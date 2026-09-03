@@ -9,6 +9,7 @@ import TipoInformaçao from './components/cadastros/TipoInformaçao';
 import Indicadores from './components/cadastros/Indicadores';
 import Equipamentos from './components/cadastros/Equipamento';
 import Safras from './components/cadastros/Safras';
+import Funcionarios from './components/cadastros/Funcionarios';
 import './App.css';
 
 function App() {
@@ -47,6 +48,7 @@ function App() {
           {tela === 'indicadores' && <Indicadores />}
           {tela === 'equipamentos' && <Equipamentos />}
           {tela === 'safras' && <Safras />}
+          {tela === 'funcionarios' && <Funcionarios />}
         </main>
       </div>
     </>
